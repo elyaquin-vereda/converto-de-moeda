@@ -3,23 +3,72 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 #money {
-    width:300px;
+    width: 300px;
     height: 300px;
     display: block;
     margin-left: auto;
     margin-right: auto;
 }
+
 body {
-    background-color: #8A51FC;;
+    background-color: #8A51FC;
+    ;
 }
-.th {
+
+.pai {
     background: #F4F4F4;
     border-radius: 20px;
-    width: 375px;
-    height: 352px;
+    width: 335px;
+    height: 575px;
     margin-right: auto;
     margin-left: auto;
 }
 
+#caixa-1 {
+    margin-left: 30px;
+}
+
+.S1 {
+    appearance: none;
+    width: 280px;
+    height: 28px;
+}
+.S2 {
+     appearance: none;
+     width: 280px;
+     height: 28px;
+   
+}
+input {
+    width: 280px;
+    height: 28px;
+}
+
+button {
+    margin-left: 30px ;
+    width: 280px;
+    height: 38px;
+    border-radius: 5px;
+    background: #772FD3; 
+    color:  #FFF;
+   
     
+}
+#caixa-2 {
+   margin-left: 138px;
+}
+.P1 {
+    color: #777;
+    
+}
+.P2 {
+    color: #555;
+}
+.P3 {
+      color: #777;
+}
+.P4 {
+      color: #555;
+}
